@@ -1,18 +1,134 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="]DT%4r2z7u8x$$:[vI@=">mySprite</variable><variable type="KIND_SpriteKind" id="3z;y=#%ym3H1W=?azUe$">Player</variable><variable type="KIND_SpriteKind" id="j*u1I71vRH)uXlRtQHUB">Projectile</variable><variable type="KIND_SpriteKind" id="aO$cC2-/usTDA4Ylu@r3">Food</variable><variable type="KIND_SpriteKind" id="K1v[NEWx~A}.oMkzL$Wp">Enemy</variable><variable type="KIND_SpriteKind" id="*?Xdb*CnaY)xmh?~Ca_S">StatusBar</variable></variables><block type="pxt-on-start" id="SWdHu(PKc^s,BPuNLy?D" x="0" y="0"><statement name="HANDLER"><block type="mp_setPlayerSprite" id="s[Bc~gi}.S[:=zb,){-d"><value name="player"><shadow type="mp_playerSelector" id="vw3vi7`Tgs#+6}U5+6$~"><field name="number">mp.PlayerNumber.One</field></shadow></value><value name="sprite"><shadow type="spritescreatenoset" id="iBsGAv#g_@P)Bxc~~FHR"><value name="img"><shadow type="screen_image_picker" id="IjH6|v!#uj1_5C#oxH!G"><field name="img">img`
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="^FI8E!;TejqbruEturAc"><field name="MEMBER">Player</field></shadow></value></shadow></value></block></statement></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="3z;y=#%ym3H1W=?azUe$">Player</variable><variable type="KIND_SpriteKind" id="j*u1I71vRH)uXlRtQHUB">Projectile</variable><variable type="KIND_SpriteKind" id="aO$cC2-/usTDA4Ylu@r3">Food</variable><variable type="KIND_SpriteKind" id="K1v[NEWx~A}.oMkzL$Wp">Enemy</variable><variable type="KIND_SpriteKind" id="*?Xdb*CnaY)xmh?~Ca_S">StatusBar</variable><variable id="]DT%4r2z7u8x$$:[vI@=">mySprite</variable><variable id="f/_Hjh+heYqk`$Gc)3@6">myEnemy</variable></variables><block type="spriteshittile" id="G;j?DM!LV=ac#;/1m:3S" x="321" y="-100"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="L$LQfLHy}VJ7v}f2}Y:`"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="aqVrvAxkFWt55k`+YeM]"><field name="MEMBER">Player</field></shadow></value><value name="tile"><shadow type="tileset_tile_picker" id="0J6@:#*AGV|7_An66Xql"><field name="tile">assets.tile`myTile8`</field></shadow></value><value name="HANDLER_DRAG_PARAM_location"><block type="argument_reporter_custom" id="fam~xQMlt]fp(T6JqbOn"><mutation duplicateondrag="true" typename="tiles.Location"></mutation><field name="VALUE">location</field></block></value><statement name="HANDLER"><block type="gameSplash" id="pLS[HnzP+[)pqqK=}3]y"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="title"><shadow type="text" id="YeY18J@csfdCnbVc49({"><field name="TEXT">jeremy's note 3: so far every thing is going good</field></shadow></value><value name="subtitle"><shadow type="text" id="KkY$F9#o62H~yMwSKKev"><field name="TEXT">except for experiment 473</field></shadow></value><next><block type="mapsettileat" id="W4rBJ.i0NM!p=lL(8^60"><value name="tile"><shadow type="tileset_tile_picker" id="HZV70r?AP9gTU/fg=X-j"><field name="tile">assets.tile`myTile7`</field></shadow></value><value name="loc"><shadow type="mapgettile" id="I@eUC(=!ez#cdGk`n+!7"><value name="col"><shadow type="math_number" id="EgOLD^aQV!xO=VyBEm6V"><field name="NUM">22</field></shadow></value><value name="row"><shadow type="math_number" id="2T]b9;VF8Cc)h:8lYix0"><field name="NUM">37</field></shadow></value></shadow></value></block></next></block></statement></block><block type="pxt-on-start" id="SWdHu(PKc^s,BPuNLy?D" x="0" y="0"><statement name="HANDLER"><block type="set_current_tilemap" id="KheS.W*rm?%Q|?YB=x$@"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="l320O,J/C=s5a#sy.DTa"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="splitscreensetBorderColor" id="1M^hJ.(/Uv?z1YY*;@|5"><value name="color"><shadow type="colorindexpicker" id="QpB.jb#jE4Thno?ex^`W"><field name="index">15</field></shadow></value><next><block type="mp_setPlayerSprite" id="s[Bc~gi}.S[:=zb,){-d"><value name="player"><shadow type="mp_playerSelector" id="vw3vi7`Tgs#+6}U5+6$~"><field name="number">mp.PlayerNumber.One</field></shadow></value><value name="sprite"><shadow type="spritescreatenoset" id="iBsGAv#g_@P)Bxc~~FHR"><value name="img"><shadow type="screen_image_picker" id="IjH6|v!#uj1_5C#oxH!G"><field name="img">img`
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 4 4 4 4 4 4 e 4 f 
+f 4 4 f f 4 4 f f 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+e 4 f b 1 1 1 1 b f 4 e 
+4 d f 1 1 1 1 1 1 f d 4 
+4 4 f 6 6 6 6 6 6 f 4 4 
+. . . f f f f f f . . . 
+. . . f f . . f f . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="^FI8E!;TejqbruEturAc"><field name="MEMBER">Player</field></shadow></value></shadow></value><next><block type="mp_setPlayerSprite" id="!XrULt;9zCm^6kR}fpO3"><value name="player"><shadow type="mp_playerSelector" id="oQ4YiKG-H|Q3wBsX*c3P"><field name="number">mp.PlayerNumber.Two</field></shadow></value><value name="sprite"><shadow type="spritescreatenoset" id="d!9FeI+2xwF8]W^p8LbA"><value name="img"><shadow type="screen_image_picker" id="pT:373Oy+L=[,j4f@p%]"><field name="img">img`
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 4 4 4 4 4 4 e 4 f 
+f 4 4 f f 4 4 f f 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+e 4 f b 1 1 1 1 b f 4 e 
+4 d f 1 1 1 1 1 1 f d 4 
+4 4 f 6 6 6 6 6 6 f 4 4 
+. . . f f f f f f . . . 
+. . . f f . . f f . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="qf?3p#SQ^6^w(r/2KRVx"><field name="MEMBER">Player</field></shadow></value></shadow></value><next><block type="run_image_animation" id=";w=T6I,(TtYX!q|6reEK"><value name="sprite"><block type="mp_getPlayerSprite" id="F^0ro^(f]du=~bDXts=%"><value name="player"><shadow type="mp_playerSelector" id="2(6VBcj1sDXU$*Hpsjit"><field name="number">mp.PlayerNumber.One</field></shadow></value></block></value><value name="frames"><shadow type="animation_editor" id=";XmaI?S~`.6Dnype@uCC"><field name="frames">[img`
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 1 1 4 4 1 1 e 4 f 
+f 4 4 1 f 4 4 f 1 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+e 4 f b 9 9 9 9 b f 4 e 
+4 d f 9 9 9 9 9 9 f d 4 
+4 4 f 6 6 6 6 6 6 f 4 4 
+. . . f f f f f f . . . 
+. . . f f . . f f . . . 
+`,img`
+. . . . . . . . . . . . 
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 1 1 4 4 1 1 e 4 f 
+f 4 4 1 f 4 4 f 1 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+. e f b 9 9 9 9 b f e . 
+e 4 f 9 9 9 9 9 9 f 4 e 
+4 d f 6 6 6 6 6 6 f d 4 
+4 4 . f f f f f f . 4 4 
+`]</field><data>{"commentRefs":[],"fieldData":{"frames":null}}</data></shadow></value><value name="frameInterval"><shadow type="timePicker" id="$5$Bd,kjKMiF#Zq.U/(z"><field name="ms">500</field></shadow></value><value name="loop"><shadow type="toggleOnOff" id="|Oq9f:Ey[}?)yHS_[:=="><field name="on">true</field></shadow></value><next><block type="run_image_animation" id="bz4~UMt-vl8)dv7ISQK*"><value name="sprite"><block type="mp_getPlayerSprite" id="C9jjXuhr_wCwhgE#kAjZ"><value name="player"><shadow type="mp_playerSelector" id="8-PXq@0V=cfkLKTlw#9a"><field name="number">mp.PlayerNumber.Two</field></shadow></value></block></value><value name="frames"><shadow type="animation_editor" id="2+07=TCkH/fi=U|Om(.5"><field name="frames">[img`
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 1 1 4 4 1 1 e 4 f 
+f 4 4 1 f 4 4 f 1 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+e 4 f f 2 2 2 2 f f 4 e 
+4 d f 2 2 2 2 2 2 f d 4 
+4 4 f 4 4 4 4 4 4 f 4 4 
+. . . f f f f f f . . . 
+. . . f f . . f f . . . 
+`,img`
+. . . . . . . . . . . . 
+. . . . f f f f . . . . 
+. . f f e e e e f f . . 
+. f f e e e e e e f f . 
+f f f f 4 e e e f f f f 
+f f f 4 4 4 e e f f f f 
+f f f 4 4 4 4 e e f f f 
+f 4 e 1 1 4 4 1 1 e 4 f 
+f 4 4 1 f 4 4 f 1 4 4 f 
+f e 4 d d d d d d 4 e f 
+. f e d d b b d d e f . 
+. f f e 4 4 4 4 e f f . 
+. e f f 2 2 2 2 f f e . 
+e 4 f 2 2 2 2 2 2 f 4 e 
+4 d f 4 4 4 4 4 4 f d 4 
+4 4 . f f f f f f . 4 4 
+`]</field><data>{"commentRefs":[],"fieldData":{"frames":null}}</data></shadow></value><value name="frameInterval"><shadow type="timePicker" id="{gEd@-l_3vE|GA4!Hrq4"><field name="ms">500</field></shadow></value><value name="loop"><shadow type="toggleOnOff" id="Lb+`)%cj~l:F@jugW4np"><field name="on">true</field></shadow></value><next><block type="mp_moveWithButtons" id="`1^[esa7zgX%L]PV6A=5"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="player"><shadow type="mp_playerSelector" id="va1.l{m$7M4LHoB{/`^H"><field name="number">mp.PlayerNumber.One</field></shadow></value><value name="vx"><shadow type="spriteSpeedPicker" id="YYA}e@fYK*eKe0oh`9G%"><field name="speed">50</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="M+eis.ZyC^A^{sC%uHCR"><field name="speed">50</field></shadow></value><next><block type="mp_moveWithButtons" id="_h$cs.M5X!H~R}LVmFvj"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="player"><shadow type="mp_playerSelector" id="K8EcTjTD%)8;PkIj5hC0"><field name="number">mp.PlayerNumber.Two</field></shadow></value><value name="vx"><shadow type="spriteSpeedPicker" id="U|rQ/$^O{4?Vo7(nkg?t"><field name="speed">50</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="2X/(~pfDxgiJs)O!5MZT"><field name="speed">50</field></shadow></value><next><block type="mapplaceontile" id="}[lHO~ik2wADgz@]ytn/"><value name="sprite"><block type="mp_getPlayerSprite" id="Jz)!mGEY}?g]jx[vGn:E"><value name="player"><shadow type="mp_playerSelector" id="ByS?eu+=o-ih`z8o{,g:"><field name="number">mp.PlayerNumber.One</field></shadow></value></block></value><value name="loc"><shadow type="mapgettile" id="u|0}~1mKHc.Ow3J/ri)9"><value name="col"><shadow type="math_number" id="bAIESLO3G$|n#0.ck]jx"><field name="NUM">7</field></shadow></value><value name="row"><shadow type="math_number" id="G7[G;au;4TCVJZyOj1|,"><field name="NUM">15</field></shadow></value></shadow></value><next><block type="mapplaceontile" id="TjT`{2m6^pD2%8?q0OV1"><value name="sprite"><block type="mp_getPlayerSprite" id="c0VSl}dBG;I!1Ya/l)Qv"><value name="player"><shadow type="mp_playerSelector" id="yhR[.OP`KEfST(Vb7N9w"><field name="number">mp.PlayerNumber.Two</field></shadow></value></block></value><value name="loc"><shadow type="mapgettile" id="SPn0Bk3y5JTC$[^C:1Y)"><value name="col"><shadow type="math_number" id="tJIA5CXEVB+!Sz)A}u5s"><field name="NUM">8</field></shadow></value><value name="row"><shadow type="math_number" id="hA%N!1TZ[!m*pMAPur6$"><field name="NUM">15</field></shadow></value></shadow></value><next><block type="splitscreensetcanerasprite" id="vKJYs;D#`;c]ujks2x^["><value name="camera"><shadow type="splitscreen_camerashadow" id="u-4C%dfLvs9$U]pUh$Zc"><field name="camera">splitScreen.Camera.Camera1</field></shadow></value><value name="sprite"><block type="mp_getPlayerSprite" id="tKrjAoZOEq[N].+4Up%N"><value name="player"><shadow type="mp_playerSelector" id=".TIy0wHOkBz1.{SF`@@F"><field name="number">mp.PlayerNumber.One</field></shadow></value></block></value><next><block type="splitscreensetcanerasprite" id="O+95?.4Y|+p(4F},t#2*"><value name="camera"><shadow type="splitscreen_camerashadow" id="=P_lCkPBd6~H@u;xLkY*"><field name="camera">splitScreen.Camera.Camera2</field></shadow></value><value name="sprite"><block type="mp_getPlayerSprite" id="6$WlBvl1}sIoR.-;#me:"><value name="player"><shadow type="mp_playerSelector" id="e20*]L%.qOYk`87{q:t0"><field name="number">mp.PlayerNumber.Two</field></shadow></value></block></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="spriteshittile" id="UTA7RnFJ|}yi[roua]jc" x="701" y="143"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="$@i8`wJlBTwD!SL:7yq="><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="J`j%2m)WX|sG^RFq[efE"><field name="MEMBER">Player</field></shadow></value><value name="tile"><shadow type="tileset_tile_picker" id="TI6FQo?^/)*;b,ZFhp[w"><field name="tile">assets.tile`myTile4`</field></shadow></value><value name="HANDLER_DRAG_PARAM_location"><block type="argument_reporter_custom" id="I=,Yi7x_W0{tk6kGqc)e"><mutation duplicateondrag="true" typename="tiles.Location"></mutation><field name="VALUE">location</field></block></value><statement name="HANDLER"><block type="set_current_tilemap" id="+7s?6fGb^`)Bro}%?Zf6"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="sK01b@kPc7HzujGTL|m/"><field name="tilemap">tilemap`level2`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level2"}}</data></shadow></value><next><block type="mapplaceontile" id="J]z@a*+U{DeRS5s_bE8q"><value name="sprite"><block type="mp_getPlayerSprite" id="9plc3@:@2#l@}E=H|[zr"><value name="player"><shadow type="mp_playerSelector" id="cAfk:+a{nLN!t66-w-A_"><field name="number">mp.PlayerNumber.One</field></shadow></value></block></value><value name="loc"><shadow type="mapgettile" id="!LQvs6z=ZAx2W3C5TCIj"><value name="col"><shadow type="math_number" id="Q)@,vjxe$ioL8LX%%onh"><field name="NUM">21</field></shadow></value><value name="row"><shadow type="math_number" id="Srlu8GhVSOdNgv]i!?gq"><field name="NUM">49</field></shadow></value></shadow></value><next><block type="mapplaceontile" id="26?KV!PU+9hdY)~$Q,Kq"><value name="sprite"><block type="mp_getPlayerSprite" id="t_6pQ^+dNa]p?d^I9qv)"><value name="player"><shadow type="mp_playerSelector" id="X3z:[n0q9io{?-EYn1Ky"><field name="number">mp.PlayerNumber.Two</field></shadow></value></block></value><value name="loc"><shadow type="mapgettile" id=")t,f!?senpB4,`NNLJl1"><value name="col"><shadow type="math_number" id=":Do6K,9%O/B%A(0pW295"><field name="NUM">22</field></shadow></value><value name="row"><shadow type="math_number" id="oo#7XB9%d)bVx+S.q478"><field name="NUM">49</field></shadow></value></shadow></value></block></next></block></next></block></statement></block><block type="spriteshittile" id=")|@j`Vw0B%J*[xKI*R(r" x="351" y="429"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="Vt]b~J5vEYYxod#X2GxX"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="`amtTH.P%}5lBUym+D1{"><field name="MEMBER">Player</field></shadow></value><value name="tile"><shadow type="tileset_tile_picker" id="{vFo#wLJ7N-|/ict[gKq"><field name="tile">assets.tile`myTile23`</field></shadow></value><value name="HANDLER_DRAG_PARAM_location"><block type="argument_reporter_custom" id="jti^(c1H2ajs!pAHUEy2"><mutation duplicateondrag="true" typename="tiles.Location"></mutation><field name="VALUE">location</field></block></value><statement name="HANDLER"><block type="variables_set" id="9X=?s{2K6(pD1N78lzg*"><field name="VAR" id="]DT%4r2z7u8x$$:[vI@=">mySprite</field><value name="VALUE"><shadow type="math_number" id="/,#_axX0y5N}AT)/V}Z7"><field name="NUM">0</field></shadow><block type="spritescreate" id="f7DSB=VFD[XJp{%FzsY+"><value name="img"><shadow type="screen_image_picker" id=";UsHH4~{5b{=qp]BdYXn"><field name="img">img`
+................
+................
+....211bb211....
+....1f2bb1f2....
+....211bb121....
+.......bb.......
+.......bb.......
+.....bbbbbb.....
+.....221212.....
+.....bbbbbb.....
+.......bb.......
+......bbbb......
+.....bbbbbb.....
+....bbbbbbbb....
+...bbb.bb.bbb...
+...cc..bb..cc...
+..fff..bb.fff...
+..fff..bb.fff...
+..fff..bb.fff...
+.......bb.......
+.......bb.......
+.......bb.......
+.......bb.......
+......bbb.......
+......b.bb......
+.....bb...b.....
+.....b....b.....
+....fff...fff...
+....fbf...fbf...
+....fff...fff...
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="uAn)HyS5M,R,fp]|9CV~"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="mapplaceontile" id="*InPVgl5gc`DdIZO--HW"><value name="sprite"><block type="variables_get" id="aDok|]F9/T%+C_{!P9y="><field name="VAR" id="]DT%4r2z7u8x$$:[vI@=">mySprite</field></block></value><value name="loc"><shadow type="mapgettile" id="JVR4(0T%fS.``}*jboZQ"><value name="col"><shadow type="math_number" id="{@~cCLL^*|]{#=W}lN[D"><field name="NUM">34</field></shadow></value><value name="row"><shadow type="math_number" id="jNkJAHcvWD%tEIJYovjP"><field name="NUM">26</field></shadow></value></shadow></value></block></next></block></statement></block></xml>
